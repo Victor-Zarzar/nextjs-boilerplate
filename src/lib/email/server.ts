@@ -1,6 +1,6 @@
 import nodemailer from "nodemailer";
-import type { SendEmailOptions } from "@/app/shared/types/email/email";
 import { env } from "@/env/server";
+import type { SendEmailOptions } from "@/types/email/email";
 
 const transporter = nodemailer.createTransport({
   host: env.SMTP_HOST,

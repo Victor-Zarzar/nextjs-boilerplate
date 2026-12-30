@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import env from "@/env.mjs";
+import { env } from "@/env/client";
 import { routing } from "@/i18n/routing";
 
 export default function sitemap(): MetadataRoute.Sitemap {

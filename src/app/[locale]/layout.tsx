@@ -1,15 +1,20 @@
 import type { Metadata } from "next";
-import { Roboto } from "next/font/google";
-import "./globals.css";
+import { Geist, Geist_Mono } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
+import { routing } from "@/i18n/routing";
+import "./globals.css";
 import { getTranslations } from "next-intl/server";
 import LayoutProvider from "@/components/layout-provider/layout-provider";
-import env from "@/env.mjs";
-import { routing } from "@/i18n/routing";
+import { env } from "@/env/client";
 
-const roboto = Roboto({
-  weight: "400",
+const geistSans = Geist({
+  variable: "--font-geist-sans",
+  subsets: ["latin"],
+});
+
+const geistMono = Geist_Mono({
+  variable: "--font-geist-mono",
   subsets: ["latin"],
 });
 
@@ -28,7 +33,7 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: "Layout" });
 
   const title = t("title");
-  const description = t("description");
+  const description = t("seoDescription");
   const ogDescription = t("ogDescription");
 
   return {
@@ -38,8 +43,7 @@ export async function generateMetadata({
     openGraph: {
       title: title,
       description: ogDescription,
-      url: `${env.NEXT_PUBLIC_WEBSITE_URL}/${locale}`,
-      siteName: "NextJS | Boilerplate Example",
+      siteName: "Victor Zarzar | Full Stack Developer",
       images: [
         {
           url: "/static/og-image.png",
@@ -50,17 +54,10 @@ export async function generateMetadata({
       locale: ogLocaleMap[locale] ?? "en_US",
       type: "website",
     },
-    alternates: {
-      canonical: `/${locale}`,
-      languages: {
-        "pt-BR": "/pt",
-        "en-US": "/en",
-        "es-ES": "/es",
-      },
-    },
     icons: {
-      icon: "/static/favicon.ico",
-      shortcut: "/static/favicon.ico",
+      icon: "/favicon.ico",
+      shortcut: "/favicon.ico",
+      apple: "/favicon.ico",
     },
     robots: {
       index: true,
@@ -93,8 +90,12 @@ export default async function LocaleLayout({
   }
 
   return (
-    <html lang={locale} suppressHydrationWarning className="dark">
-      <body className={roboto.className}>
+    <html
+      lang={locale}
+      suppressHydrationWarning
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+    >
+      <body className="min-h-full flex flex-col">
         <NextIntlClientProvider>
           <LayoutProvider>{children}</LayoutProvider>
         </NextIntlClientProvider>
