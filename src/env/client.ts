@@ -1,13 +1,7 @@
 import { createEnv } from "@t3-oss/env-nextjs";
-import { z } from "zod";
+import * as z from "zod";
 
-const env = createEnv({
-  server: {
-    NODE_ENV: z
-      .enum(["development", "test", "production"])
-      .default("development"),
-  },
-
+export const env = createEnv({
   client: {
     NEXT_PUBLIC_WEBSITE_URL: z
       .string()
@@ -27,16 +21,17 @@ const env = createEnv({
         }
         return value === "true";
       }),
-  },
 
+    NEXT_PUBLIC_SENTRY_DSN: z.url().optional(),
+    NEXT_PUBLIC_GOOGLE_RECAPTCHA_PUBLIC_KEY: z.string(),
+  },
   runtimeEnv: {
-    NODE_ENV: process.env.NODE_ENV,
+    NEXT_PUBLIC_GOOGLE_RECAPTCHA_PUBLIC_KEY:
+      process.env.NEXT_PUBLIC_GOOGLE_RECAPTCHA_PUBLIC_KEY,
     NEXT_PUBLIC_WEBSITE_URL: process.env.NEXT_PUBLIC_WEBSITE_URL,
     NEXT_PUBLIC_DISABLE_DEVTOOLS: process.env.NEXT_PUBLIC_DISABLE_DEVTOOLS,
+    NEXT_PUBLIC_SENTRY_DSN: process.env.NEXT_PUBLIC_SENTRY_DSN,
   },
-
-  skipValidation: !!process.env.SKIP_ENV_VALIDATION,
+  skipValidation: process.env.SKIP_ENV_VALIDATION === "true",
   emptyStringAsUndefined: true,
 });
-
-export default env;

@@ -1,5 +1,7 @@
+import { withSentryConfig } from "@sentry/nextjs/config";
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
+import { env } from "@/env/server";
 
 const csp = [
   "default-src 'self'",
@@ -44,8 +46,35 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  agentRules: false,
+  experimental: {
+    agentUpgrade: false,
+  },
+  typedRoutes: true,
+  reactCompiler: true,
+  poweredByHeader: false,
+  allowedDevOrigins: ["127.0.0.1", "local-origin.dev", "*.local-origin.dev"],
   images: {
     qualities: [75, 90],
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "res.cloudinary.com",
+        pathname: "/**",
+      },
+      {
+        protocol: "https",
+        hostname: "**.dev.to",
+      },
+      {
+        protocol: "https",
+        hostname: "**.amazonaws.com",
+      },
+      {
+        protocol: "https",
+        hostname: "**.victorzarzar.com.br",
+      },
+    ],
   },
   async headers() {
     return [
@@ -59,4 +88,16 @@ const nextConfig: NextConfig = {
 
 const withNextIntl = createNextIntlPlugin();
 
-export default withNextIntl(nextConfig);
+export default withSentryConfig(withNextIntl(nextConfig), {
+  org: env.SENTRY_ORG,
+  project: env.SENTRY_PROJECT,
+  authToken: env.SENTRY_AUTH_TOKEN,
+  sourcemaps: {
+    disable: false,
+    assets: ["**/*.js", "**/*.js.map"],
+    ignore: ["**/node_modules/**"],
+    deleteSourcemapsAfterUpload: true,
+  },
+  silent: !process.env.CI,
+  widenClientFileUpload: true,
+});
