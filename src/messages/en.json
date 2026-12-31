@@ -1,7 +1,7 @@
 {
   "Layout": {
     "title": "NextJS Boilerplate",
-    "description": "Production-ready Next.js boilerplate with internationalization, theming, Docker support, CI/CD and best practices built-in.",
+    "seoDescription": "Production-ready Next.js boilerplate with internationalization, theming, Docker support, CI/CD and best practices built-in.",
     "ogDescription": "Kickstart your Next.js projects with a scalable, production-ready foundation."
   },
   "Home": {
@@ -83,5 +83,193 @@
   "Unauthorized": {
     "title": "Access denied",
     "p": "You don't have permission to access this page."
+  },
+  "SignIn": {
+    "title": "Login in Admin account",
+    "title-card": "Sign In",
+    "subtitle": "Enter your email below to login to your account",
+    "emailLabel": "Email",
+    "emailPlaceholder": "m@example.com",
+    "passwordLabel": "Password",
+    "forgotPassword": "Forgot your password?",
+    "submit": "Login",
+    "orContinueWith": "Or continue with",
+    "github": "Login with GitHub",
+    "noAccount": "Don't have an account?",
+    "signup": "Sign up",
+    "invalidemail": "Invalid email",
+    "passwordrequired": "Password is required",
+    "emailrequired": "Please enter your email.",
+    "passwordmin": "Password must be at least 6 characters",
+    "passwordmax": "Password must be at most 100 characters",
+    "backToHome": "Back to Home",
+    "signinFailed": "Failed to sign in",
+    "error401": "Incorrect email or password.",
+    "error403": "Your access is blocked. Please contact support.",
+    "captcha-not-ready": "captcha is not ready",
+    "captcha-failed": "captcha failed. please try again.",
+    "loading": "Loading..."
+  },
+  "SignUp": {
+    "title": "Create account",
+    "subtitle": "Create your administrator account to access the dashboard.",
+    "title-card": "Sign up",
+    "nameLabel": "Name",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "confirmPasswordLabel": "Confirm password",
+    "submit": "Create account",
+    "creatingAccount": "Creating account...",
+    "nameMin": "Name must contain at least 2 characters.",
+    "nameMax": "Name must contain at most 100 characters.",
+    "emailRequired": "Email is required.",
+    "invalidEmail": "Enter a valid email address.",
+    "passwordMin": "Password must contain at least 6 characters.",
+    "passwordMax": "Password must contain at most 100 characters.",
+    "confirmPasswordRequired": "Confirm your password.",
+    "passwordMismatch": "Passwords do not match.",
+    "captcha-not-ready": "reCAPTCHA is not ready yet.",
+    "captcha-failed": "Unable to validate reCAPTCHA.",
+    "signupSuccess": "Account created successfully.",
+    "signupFailed": "Unable to create account.",
+    "unexpectedError": "An unexpected error occurred while creating the account.",
+    "error403": "Sign up is not available.",
+    "error429": "Too many attempts. Please wait and try again.",
+    "alreadyHaveAccount": "Already have an account?",
+    "signIn": "Sign in",
+    "verificationEmailSent": "We sent a verification link to your email."
+  },
+  "VerifyEmail": {
+    "title": "Verify your email",
+    "subtitle": "Confirm your email address to continue.",
+    "title-card": "Email verification",
+    "description": "We sent a verification link to:",
+    "checkSpam": "Can't find the email? Check your spam folder as well.",
+    "resend": "Resend email",
+    "resending": "Resending...",
+    "resendSuccess": "Verification email resent successfully.",
+    "resendFailed": "Unable to resend the verification email.",
+    "missingEmail": "Unable to identify the email address.",
+    "backToSignIn": "Back to sign in",
+    "captcha-not-ready": "reCAPTCHA is not ready yet.",
+    "captcha-failed": "Unable to validate reCAPTCHA.",
+    "error429": "Too many attempts. Please wait and try again.",
+    "unexpectedError": "An unexpected error occurred. Please try again.",
+    "verificationEmailSent": "We sent a verification link to your email."
+  },
+  "ForgotPassword": {
+    "title": "Recover password",
+    "subtitle": "Enter your email address to receive a password recovery link.",
+    "title-card": "Forgot your password?",
+    "description": "Enter the email associated with your account. If an account exists, we'll send you a link to reset your password.",
+    "emailPlaceholder": "you@example.com",
+    "invalidEmail": "Enter a valid email address.",
+    "submit": "Send recovery link",
+    "sending": "Sending...",
+    "backToSignIn": "Back to sign in",
+    "requestSuccess": "If an account exists with this email, we'll send instructions to reset your password.",
+    "requestFailed": "Unable to request a password reset.",
+    "unexpectedError": "An unexpected error occurred. Please try again.",
+    "error429": "Too many attempts. Please wait a moment before trying again.",
+    "captcha-not-ready": "The security verification is not ready yet. Please try again.",
+    "captcha-failed": "Unable to complete the security verification."
+  },
+  "ResetPassword": {
+    "title": "Reset password",
+    "subtitle": "Create a new password to access your account.",
+    "title-card": "Create a new password",
+    "passwordPlaceholder": "New password",
+    "confirmPasswordPlaceholder": "Confirm new password",
+    "passwordMin": "Your password must be at least 8 characters.",
+    "confirmPasswordRequired": "Please confirm your new password.",
+    "passwordMismatch": "The passwords do not match.",
+    "submit": "Reset password",
+    "resetting": "Resetting...",
+    "backToSignIn": "Back to sign in",
+    "resetSuccess": "Your password has been reset successfully.",
+    "resetFailed": "Unable to reset your password.",
+    "unexpectedError": "An unexpected error occurred. Please try again.",
+    "invalidToken": "This recovery link is invalid or has expired.",
+    "invalidOrExpiredToken": "The recovery link is invalid or has expired. Please request a new link.",
+    "invalidTokenTitle": "Invalid or expired link",
+    "invalidTokenDescription": "This recovery link is no longer valid. Request a new link to reset your password.",
+    "requestNewLink": "Request a new link"
+  },
+  "twoFactor": {
+    "title": "Two-step verification",
+    "subtitle": "Enter the code from your Google Authenticator app below",
+    "codeLabel": "Google Authenticator code",
+    "codeLength": "The code must be exactly 6 digits",
+    "verify": "Verify",
+    "secureNote": "Your account is protected with two-factor authentication",
+    "backToLogin": "Back to login",
+    "codeExpires": "The code expires in 30 seconds",
+    "invalidCode": "Invalid code",
+    "successVerified": "2FA verified successfully",
+    "onlyNumbers": "Only numbers are allowed",
+    "recoveryTitle": "Use a recovery code",
+    "recoveryCodeLabel": "Recovery code",
+    "recoveryCodeRequired": "Enter a recovery code",
+    "invalidRecoveryCode": "Invalid or already used recovery code",
+    "verifyRecovery": "Verify recovery code",
+    "useRecoveryCode": "Use a recovery code",
+    "useAuthenticator": "Use Google Authenticator",
+    "verifying": "Verifying..."
+  },
+  "twoFactorSetup": {
+    "passwordMinLength": "Password must contain at least 6 characters.",
+    "passwordMaxLength": "Password is too long.",
+    "codeLength": "The code must contain 6 digits.",
+    "onlyNumbers": "The code must contain only numbers.",
+    "status": {
+      "title": "Two-factor authentication",
+      "enabled": "Enabled",
+      "disabled": "Disabled",
+      "enabledDescription": "Your account is protected with an authenticator app.",
+      "disabledDescription": "Protect your administrator account with an authenticator app.",
+      "replaceAuthenticator": "Replace authenticator",
+      "enable": "Enable two-factor authentication"
+    },
+    "password": {
+      "title": "Confirm your password",
+      "label": "Password"
+    },
+    "authenticator": {
+      "title": "Set up authenticator",
+      "scanDescription": "Scan this QR code with your authenticator app.",
+      "codeLabel": "Authenticator code"
+    },
+    "recovery": {
+      "title": "Save your recovery codes",
+      "description": "Store these codes somewhere safe. Each recovery code can only be used once.",
+      "copy": "Copy recovery codes",
+      "saved": "I saved my recovery codes"
+    },
+    "completed": {
+      "title": "Two-factor authentication configured",
+      "description": "Your authenticator is ready to protect your administrator account."
+    },
+    "actions": {
+      "cancel": "Cancel",
+      "continue": "Continue",
+      "preparing": "Preparing...",
+      "verifying": "Verifying...",
+      "verifyAuthenticator": "Verify authenticator",
+      "done": "Done"
+    },
+    "errors": {
+      "replaceAuthenticator": "Unable to replace the current authenticator.",
+      "startSetup": "Unable to start two-factor authentication setup.",
+      "configure": "Unable to configure two-factor authentication.",
+      "createTotp": "Unable to create TOTP authenticator.",
+      "unexpectedSetup": "An unexpected error occurred while configuring two-factor authentication.",
+      "invalidAuthenticatorCode": "The authenticator code is invalid.",
+      "unexpectedVerification": "An unexpected error occurred while verifying the authenticator.",
+      "copyRecoveryCodes": "Unable to copy recovery codes."
+    },
+    "success": {
+      "authenticatorConfigured": "Authenticator successfully configured.",
+      "recoveryCodesCopied": "Recovery codes copied."
+    }
   }
 }

@@ -1,7 +1,7 @@
 {
   "Layout": {
     "title": "NextJS Boilerplate",
-    "description": "Boilerplate Next.js pronto para produção com internacionalização, temas, suporte a Docker, CI/CD e boas práticas integradas.",
+    "seoDescription": "Boilerplate Next.js pronto para produção com internacionalização, temas, suporte a Docker, CI/CD e boas práticas integradas.",
     "ogDescription": "Inicie seus projetos Next.js com uma base escalável e pronta para produção."
   },
   "Home": {
@@ -83,5 +83,193 @@
   "Unauthorized": {
     "title": "Acesso negado",
     "p": "Você não tem permissão para acessar esta página."
+  },
+  "SignIn": {
+    "title": "Entrar na conta de administrador",
+    "title-card": "Entrar",
+    "subtitle": "Informe seu e-mail abaixo para entrar na sua conta",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "m@example.com",
+    "passwordLabel": "Senha",
+    "forgotPassword": "Esqueceu sua senha?",
+    "submit": "Entrar",
+    "orContinueWith": "Ou continue com",
+    "github": "Entrar com GitHub",
+    "noAccount": "Não tem uma conta?",
+    "signup": "Cadastre-se",
+    "invalidemail": "E-mail inválido",
+    "passwordrequired": "A senha é obrigatória",
+    "emailrequired": "Informe seu e-mail.",
+    "passwordmin": "A senha deve ter pelo menos 6 caracteres",
+    "passwordmax": "A senha deve ter no máximo 100 caracteres",
+    "backToHome": "Voltar ao início",
+    "signinFailed": "Falha ao entrar",
+    "error401": "E-mail ou senha incorretos.",
+    "error403": "Seu acesso está bloqueado. Entre em contato com o suporte.",
+    "captcha-not-ready": "o captcha ainda não está pronto",
+    "captcha-failed": "falha no captcha. tente novamente.",
+    "loading": "Carregando..."
+  },
+  "SignUp": {
+    "title": "Criar conta",
+    "subtitle": "Crie sua conta de administrador para acessar o dashboard.",
+    "title-card": "Cadastrar",
+    "nameLabel": "Nome",
+    "emailLabel": "E-mail",
+    "passwordLabel": "Senha",
+    "confirmPasswordLabel": "Confirmar senha",
+    "submit": "Criar conta",
+    "creatingAccount": "Criando conta...",
+    "nameMin": "O nome deve ter pelo menos 2 caracteres.",
+    "nameMax": "O nome deve ter no máximo 100 caracteres.",
+    "emailRequired": "O e-mail é obrigatório.",
+    "invalidEmail": "Informe um endereço de e-mail válido.",
+    "passwordMin": "A senha deve ter pelo menos 6 caracteres.",
+    "passwordMax": "A senha deve ter no máximo 100 caracteres.",
+    "confirmPasswordRequired": "Confirme sua senha.",
+    "passwordMismatch": "As senhas não coincidem.",
+    "captcha-not-ready": "O reCAPTCHA ainda não está pronto.",
+    "captcha-failed": "Não foi possível validar o reCAPTCHA.",
+    "signupSuccess": "Conta criada com sucesso.",
+    "signupFailed": "Não foi possível criar a conta.",
+    "unexpectedError": "Ocorreu um erro inesperado ao criar a conta.",
+    "error403": "O cadastro não está disponível.",
+    "error429": "Muitas tentativas. Aguarde e tente novamente.",
+    "alreadyHaveAccount": "Já tem uma conta?",
+    "signIn": "Entrar",
+    "verificationEmailSent": "Enviamos um link de verificação para o seu e-mail."
+  },
+  "VerifyEmail": {
+    "title": "Verifique seu e-mail",
+    "subtitle": "Confirme seu endereço de e-mail para continuar.",
+    "title-card": "Verificação de e-mail",
+    "description": "Enviamos um link de verificação para:",
+    "checkSpam": "Não encontrou o e-mail? Verifique também a pasta de spam.",
+    "resend": "Reenviar e-mail",
+    "resending": "Reenviando...",
+    "resendSuccess": "E-mail de verificação reenviado com sucesso.",
+    "resendFailed": "Não foi possível reenviar o e-mail de verificação.",
+    "missingEmail": "Não foi possível identificar o endereço de e-mail.",
+    "backToSignIn": "Voltar para o login",
+    "captcha-not-ready": "O reCAPTCHA ainda não está pronto.",
+    "captcha-failed": "Não foi possível validar o reCAPTCHA.",
+    "error429": "Muitas tentativas. Aguarde e tente novamente.",
+    "unexpectedError": "Ocorreu um erro inesperado. Tente novamente.",
+    "verificationEmailSent": "Enviamos um link de verificação para o seu e-mail."
+  },
+  "ForgotPassword": {
+    "title": "Recuperar senha",
+    "subtitle": "Informe seu e-mail para receber um link de recuperação de senha.",
+    "title-card": "Esqueceu sua senha?",
+    "description": "Informe o e-mail associado à sua conta. Se existir uma conta, enviaremos um link para redefinir sua senha.",
+    "emailPlaceholder": "voce@exemplo.com",
+    "invalidEmail": "Informe um endereço de e-mail válido.",
+    "submit": "Enviar link de recuperação",
+    "sending": "Enviando...",
+    "backToSignIn": "Voltar para o login",
+    "requestSuccess": "Se existir uma conta com este e-mail, enviaremos instruções para redefinir sua senha.",
+    "requestFailed": "Não foi possível solicitar a redefinição de senha.",
+    "unexpectedError": "Ocorreu um erro inesperado. Tente novamente.",
+    "error429": "Muitas tentativas. Aguarde um momento antes de tentar novamente.",
+    "captcha-not-ready": "A verificação de segurança ainda não está pronta. Tente novamente.",
+    "captcha-failed": "Não foi possível concluir a verificação de segurança."
+  },
+  "ResetPassword": {
+    "title": "Redefinir senha",
+    "subtitle": "Crie uma nova senha para acessar sua conta.",
+    "title-card": "Crie uma nova senha",
+    "passwordPlaceholder": "Nova senha",
+    "confirmPasswordPlaceholder": "Confirme a nova senha",
+    "passwordMin": "Sua senha deve ter pelo menos 8 caracteres.",
+    "confirmPasswordRequired": "Confirme sua nova senha.",
+    "passwordMismatch": "As senhas não coincidem.",
+    "submit": "Redefinir senha",
+    "resetting": "Redefinindo...",
+    "backToSignIn": "Voltar para o login",
+    "resetSuccess": "Sua senha foi redefinida com sucesso.",
+    "resetFailed": "Não foi possível redefinir sua senha.",
+    "unexpectedError": "Ocorreu um erro inesperado. Tente novamente.",
+    "invalidToken": "Este link de recuperação é inválido ou expirou.",
+    "invalidOrExpiredToken": "O link de recuperação é inválido ou expirou. Solicite um novo link.",
+    "invalidTokenTitle": "Link inválido ou expirado",
+    "invalidTokenDescription": "Este link de recuperação não é mais válido. Solicite um novo link para redefinir sua senha.",
+    "requestNewLink": "Solicitar novo link"
+  },
+  "twoFactor": {
+    "title": "Verificação em duas etapas",
+    "subtitle": "Digite abaixo o código do seu app Google Authenticator",
+    "codeLabel": "Código do Google Authenticator",
+    "codeLength": "O código deve ter exatamente 6 dígitos",
+    "verify": "Verificar",
+    "secureNote": "Sua conta está protegida com autenticação em duas etapas",
+    "backToLogin": "Voltar para o login",
+    "codeExpires": "O código expira em 30 segundos",
+    "invalidCode": "Código inválido",
+    "successVerified": "2FA verificado com sucesso",
+    "onlyNumbers": "Somente números são permitidos",
+    "recoveryTitle": "Use um código de recuperação",
+    "recoveryCodeLabel": "Código de recuperação",
+    "recoveryCodeRequired": "Informe um código de recuperação",
+    "invalidRecoveryCode": "Código de recuperação inválido ou já utilizado",
+    "verifyRecovery": "Verificar código de recuperação",
+    "useRecoveryCode": "Usar um código de recuperação",
+    "useAuthenticator": "Usar o Google Authenticator",
+    "verifying": "Verificando..."
+  },
+  "twoFactorSetup": {
+    "passwordMinLength": "A senha deve ter pelo menos 6 caracteres.",
+    "passwordMaxLength": "A senha é muito longa.",
+    "codeLength": "O código deve ter 6 dígitos.",
+    "onlyNumbers": "O código deve conter apenas números.",
+    "status": {
+      "title": "Autenticação em duas etapas",
+      "enabled": "Ativada",
+      "disabled": "Desativada",
+      "enabledDescription": "Sua conta está protegida com um app autenticador.",
+      "disabledDescription": "Proteja sua conta de administrador com um app autenticador.",
+      "replaceAuthenticator": "Substituir autenticador",
+      "enable": "Ativar autenticação em duas etapas"
+    },
+    "password": {
+      "title": "Confirme sua senha",
+      "label": "Senha"
+    },
+    "authenticator": {
+      "title": "Configurar autenticador",
+      "scanDescription": "Escaneie este QR code com o seu app autenticador.",
+      "codeLabel": "Código do autenticador"
+    },
+    "recovery": {
+      "title": "Salve seus códigos de recuperação",
+      "description": "Guarde estes códigos em um lugar seguro. Cada código de recuperação só pode ser usado uma vez.",
+      "copy": "Copiar códigos de recuperação",
+      "saved": "Salvei meus códigos de recuperação"
+    },
+    "completed": {
+      "title": "Autenticação em duas etapas configurada",
+      "description": "Seu autenticador está pronto para proteger sua conta de administrador."
+    },
+    "actions": {
+      "cancel": "Cancelar",
+      "continue": "Continuar",
+      "preparing": "Preparando...",
+      "verifying": "Verificando...",
+      "verifyAuthenticator": "Verificar autenticador",
+      "done": "Concluir"
+    },
+    "errors": {
+      "replaceAuthenticator": "Não foi possível substituir o autenticador atual.",
+      "startSetup": "Não foi possível iniciar a configuração da autenticação em duas etapas.",
+      "configure": "Não foi possível configurar a autenticação em duas etapas.",
+      "createTotp": "Não foi possível criar o autenticador TOTP.",
+      "unexpectedSetup": "Ocorreu um erro inesperado ao configurar a autenticação em duas etapas.",
+      "invalidAuthenticatorCode": "O código do autenticador é inválido.",
+      "unexpectedVerification": "Ocorreu um erro inesperado ao verificar o autenticador.",
+      "copyRecoveryCodes": "Não foi possível copiar os códigos de recuperação."
+    },
+    "success": {
+      "authenticatorConfigured": "Autenticador configurado com sucesso.",
+      "recoveryCodesCopied": "Códigos de recuperação copiados."
+    }
   }
 }
