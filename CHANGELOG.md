@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.0](https://github.com/Victor-Zarzar/nextjs-boilerplate/compare/v1.3.0...v1.4.0) (2027-01-01)
+
+
+### Features
+
+* add admin and dashboard layouts with sidebar navigation and access control ([c19a840](https://github.com/Victor-Zarzar/nextjs-boilerplate/commit/c19a840a0204fb26eae5a25525b77516eec4df87))
+* add authentication pages and forms with two-factor support ([8132750](https://github.com/Victor-Zarzar/nextjs-boilerplate/commit/8132750c87e1722dbe55363c0fed17b2ef60aa01))
+
 ## [1.3.0](https://github.com/Victor-Zarzar/nextjs-boilerplate/compare/v1.2.0...v1.3.0) (2026-04-10)
 
 ### Features
