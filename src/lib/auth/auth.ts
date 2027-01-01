@@ -1,6 +1,6 @@
 import { hash, verify } from "argon2";
 import type { BetterAuthOptions } from "better-auth";
-import { betterAuth } from "better-auth";
+import { APIError, betterAuth } from "better-auth";
 import { drizzleAdapter } from "better-auth/adapters/drizzle";
 import {
   captcha,
@@ -11,6 +11,7 @@ import {
 } from "better-auth/plugins";
 import { env as clientEnv } from "@/env/client";
 import { env as serverEnv } from "@/env/server";
+import { isOwnerEmail } from "@/helper/is-owner";
 import { db } from "@/lib/db";
 import * as authSchema from "@/lib/db/schemas/auth";
 import { sendVerificationEmail } from "@/lib/email/send-verification";
@@ -27,6 +28,35 @@ const authOptions = {
     usePlural: false,
   }),
   trustedOrigins: [serverEnv.BETTER_AUTH_URL],
+  user: {
+    additionalFields: {
+      role: { type: "string", defaultValue: "user", input: false },
+    },
+    deleteUser: {
+      enabled: true,
+      beforeDelete: async (user) => {
+        if (isOwnerEmail(user.email)) {
+          throw new APIError("BAD_REQUEST", {
+            message: "The main admin cannot be deleted",
+          });
+        }
+      },
+    },
+  },
+  databaseHooks: {
+    user: {
+      create: {
+        before: async (user) => {
+          return {
+            data: {
+              ...user,
+              role: isOwnerEmail(user.email) ? "admin" : "user",
+            },
+          };
+        },
+      },
+    },
+  },
   emailVerification: {
     sendOnSignUp: true,
     expiresIn: 60 * 15,
@@ -135,10 +165,13 @@ export const auth = betterAuth({
   plugins: [
     ...(authOptions.plugins ?? []),
     customSession(async ({ user, session }) => {
+      const isOwner = isOwnerEmail(user.email);
+
       return {
         user: {
           ...user,
-          isAdmin: user.email === serverEnv.ADMIN_EMAIL,
+          isOwner,
+          isAdmin: isOwner || user.role === "admin",
         },
         session,
       };

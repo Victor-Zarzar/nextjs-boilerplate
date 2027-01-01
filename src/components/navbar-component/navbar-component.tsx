@@ -1,13 +1,14 @@
 "use client";
 
-import { LanguagesIcon, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useState } from "react";
-import LangToggler from "@/components/language-selector/language-selector";
+import LanguageToggle from "@/components/lang-toggle/lang-toggle";
 import ToggleButton from "@/components/toggle-mode/toggle-mode";
-import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
+import { publicCommandLinks } from "../command-links/command-links";
+import CommandPalette from "../command-palette/command-palette";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -57,13 +58,8 @@ export default function Navbar() {
           </div>
 
           <div className="flex items-center space-x-3">
-            <LangToggler
-              trigger={
-                <Button variant="outline" size="icon" type="button">
-                  <LanguagesIcon />
-                </Button>
-              }
-            />
+            <CommandPalette links={publicCommandLinks} showSettings={false} />
+            <LanguageToggle />
             <ToggleButton />
           </div>
         </div>

@@ -7,7 +7,7 @@ import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
-import type { CookieConsentProps } from "@/types/cookies";
+import type { CookieConsentProps } from "@/types/cookies/cookies";
 
 export default function CookieConsentComponent({
   demo = false,

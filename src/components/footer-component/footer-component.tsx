@@ -4,7 +4,11 @@ import { useTranslations } from "next-intl";
 import { FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa";
 import { MdOutlineEmail } from "react-icons/md";
 import { Link } from "@/i18n/navigation";
-import type { FooterLink, FooterSection, SocialLink } from "@/types/footer";
+import type {
+  FooterLink,
+  FooterSection,
+  SocialLink,
+} from "@/types/footer/footer";
 
 export type FooterLinks = Record<FooterSection, FooterLink[]>;
 

@@ -77,10 +77,9 @@ export default function SignInForm({
           },
           async onSuccess(context) {
             if (context.data.twoFactorRedirect) {
-              router.push("/auth/two-factor");
               return;
             }
-            router.push("/dashboard");
+            router.push("/auth/continue");
           },
         },
       });

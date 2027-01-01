@@ -1,19 +1,26 @@
 {
   "Layout": {
-    "title": "NextJS Boilerplate",
-    "seoDescription": "Production-ready Next.js boilerplate with internationalization, theming, Docker support, CI/CD and best practices built-in.",
-    "ogDescription": "Kickstart your Next.js projects with a scalable, production-ready foundation."
+    "title": "Next.js Boilerplate FullStack",
+    "seoDescription": "A production-ready Next.js full-stack boilerplate with internationalization, theming, Docker support, CI/CD, and built-in best practices.",
+    "ogDescription": "Kickstart your full-stack Next.js projects with a scalable, production-ready foundation."
   },
   "Home": {
-    "description": "Production-ready Next.js boilerplate with internationalization, theming, Docker support, CI/CD and best practices built-in."
+    "description": "A production-ready Next.js full-stack boilerplate with internationalization, theming, Docker support, CI/CD, and built-in best practices."
   },
   "Manifest": {
-    "name": "NextJS Boilerplate",
-    "shortName": "Boilerplate",
-    "description": "Kickstart your Next.js projects with a scalable, production-ready foundation."
+    "name": "Next.js Boilerplate FullStack",
+    "shortName": "FullStack",
+    "description": "Kickstart your full-stack Next.js projects with a scalable, production-ready foundation."
+  },
+  "AdminNavbar": {
+    "hello": "Hello,",
+    "signOut": "Sign out",
+    "profile": "Profile",
+    "settings": "Settings",
+    "security": "Security"
   },
   "Navbar": {
-    "titlenavbar": "NextJS Boilerplate",
+    "titlenavbar": "Next.js Boilerplate FullStack",
     "language": "Language",
     "english": "English",
     "portuguese": "Portuguese",
@@ -39,7 +46,7 @@
     "description": "This page provides more information about our company, project, or purpose"
   },
   "Footer": {
-    "description": "Build modern web applications with our Next.js boilerplate. Fast, scalable, and production-ready.",
+    "description": "Build modern web applications with Next.js Boilerplate FullStack. Fast, scalable, and production-ready.",
     "product": "Product",
     "features": "Features",
     "pricing": "Pricing",
@@ -270,6 +277,45 @@
     "success": {
       "authenticatorConfigured": "Authenticator successfully configured.",
       "recoveryCodesCopied": "Recovery codes copied."
+    }
+  },
+  "CommandPalette": {
+    "searchPlaceholder": "Search pages...",
+    "pressToNavigate": "Press ⌘K to navigate",
+    "command": {
+      "title": "Dashboard - Next.js Boilerplate FullStack",
+      "navigate": "Navigation",
+      "settings": "Settings",
+      "empty": "No results found",
+      "description": "Page description",
+      "navigation": "Navigation"
+    },
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "services": "Services",
+      "projects": "Projects",
+      "blog": "Blog",
+      "contact": "Contact",
+      "settings": "Settings",
+      "dashboard": "Dashboard",
+      "courses": "Courses",
+      "new-course": "New Course",
+      "posts": {
+        "index": "Posts",
+        "new": "New post",
+        "tags": "Tags"
+      },
+      "tags": {
+        "new": "New tag"
+      },
+      "analytics": {
+        "title": "Analytics",
+        "overview": "Overview",
+        "traffic": "Traffic",
+        "security": "Security"
+      },
+      "newsletter": "Newsletter"
     }
   }
 }

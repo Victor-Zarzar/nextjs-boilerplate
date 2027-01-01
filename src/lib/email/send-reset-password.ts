@@ -13,7 +13,7 @@ export async function sendResetPasswordEmail({
     text: [
       `Hello ${name},`,
       "",
-      "We received a request to reset your Portfolio Blog password.",
+      "We received a request to reset your Nextjs Boilerplate password.",
       "",
       url,
       "",
@@ -92,7 +92,7 @@ export async function sendResetPasswordEmail({
                         "
                       >
                         We received a request to reset the password for your
-                        Portfolio Blog account.
+                        Nextjs Boilerplate account.
                       </p>
 
                       <a

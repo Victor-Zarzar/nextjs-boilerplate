@@ -1,19 +1,26 @@
 {
   "Layout": {
-    "title": "NextJS Boilerplate",
-    "seoDescription": "Boilerplate de Next.js listo para producción con internacionalización, soporte para temas, Docker, CI/CD y mejores prácticas integradas.",
-    "ogDescription": "Comienza tus proyectos Next.js con una base escalable y preparada para producción."
+    "title": "Next.js Boilerplate FullStack",
+    "seoDescription": "Boilerplate full-stack de Next.js listo para producción, con internacionalización, temas, soporte para Docker, CI/CD y buenas prácticas integradas.",
+    "ogDescription": "Inicia tus proyectos full-stack con Next.js usando una base escalable y lista para producción."
   },
   "Home": {
-    "description": "Boilerplate de Next.js listo para producción con internacionalización, soporte para temas, Docker, CI/CD y mejores prácticas integradas."
+    "description": "Boilerplate full-stack de Next.js listo para producción, con internacionalización, temas, soporte para Docker, CI/CD y buenas prácticas integradas."
   },
   "Manifest": {
-    "name": "NextJS Boilerplate",
-    "shortName": "Boilerplate",
-    "description": "Comienza tus proyectos Next.js con una base escalable y preparada para producción."
+    "name": "Next.js Boilerplate FullStack",
+    "shortName": "FullStack",
+    "description": "Inicia tus proyectos full-stack con Next.js usando una base escalable y lista para producción."
+  },
+  "AdminNavbar": {
+    "hello": "Hola,",
+    "signOut": "Cerrar sesión",
+    "profile": "Perfil",
+    "settings": "Configuración",
+    "security": "Seguridad"
   },
   "Navbar": {
-    "titlenavbar": "NextJS Boilerplate",
+    "titlenavbar": "Next.js Boilerplate FullStack",
     "language": "Idioma",
     "english": "Inglés",
     "portuguese": "Portugués",
@@ -36,10 +43,10 @@
   },
   "AboutPage": {
     "title": "Acerca de",
-    "description": "Esta página presenta más información sobre nuestra empresa, proyecto o propósito"
+    "description": "Esta página ofrece más información sobre nuestra empresa, proyecto o propósito."
   },
   "Footer": {
-    "description": "Crea aplicaciones web modernas con nuestro boilerplate de Next.js. Rápido, escalable y listo para producción.",
+    "description": "Crea aplicaciones web modernas con Next.js Boilerplate FullStack. Rápido, escalable y listo para producción.",
     "product": "Producto",
     "features": "Características",
     "pricing": "Precios",
@@ -48,12 +55,12 @@
     "company": "Empresa",
     "about": "Acerca de",
     "blog": "Blog",
-    "careers": "Carreras",
+    "careers": "Empleo",
     "contact": "Contacto",
     "legal": "Legal",
-    "privacy": "Política de Privacidad",
-    "terms": "Términos del Servicio",
-    "cookies": "Política de Cookies",
+    "privacy": "Política de privacidad",
+    "terms": "Términos del servicio",
+    "cookies": "Política de cookies",
     "licenses": "Licencias",
     "rightsReserved": "Todos los derechos reservados.",
     "madeWith": "Hecho con",
@@ -64,21 +71,21 @@
     "accept": "Aceptar",
     "decline": "Rechazar",
     "message": "Usamos cookies para mejorar tu experiencia.",
-    "privacyLink": "Lee nuestra Política de Privacidad",
+    "privacyLink": "Lee nuestra política de privacidad",
     "error": "Error al aceptar las cookies"
   },
   "NotFound": {
-    "p": "Lo sentimos, no pudimos encontrar esta página.",
-    "button": "Volver a la página principal"
+    "p": "Lo sentimos, no hemos podido encontrar esta página.",
+    "button": "Volver a la página de inicio"
   },
   "Error": {
     "title": "Algo salió mal",
-    "description": "Ocurrió un error inesperado al cargar esta página. No te preocupes — ya hemos sido notificados y puedes continuar navegando con normalidad.",
-    "return-home": "Volver a la página principal"
+    "description": "Se produjo un error inesperado al cargar esta página. No te preocupes: hemos recibido una notificación y puedes seguir navegando con normalidad.",
+    "return-home": "Volver a la página de inicio"
   },
   "PrivacyPolicy": {
-    "title": "Política de Privacidad",
-    "description": "Esta página explica cómo recopilamos, usamos y protegemos su información al utilizar nuestro sitio web"
+    "title": "Política de privacidad",
+    "description": "Esta página explica cómo recopilamos, usamos y protegemos tu información cuando utilizas nuestro sitio web."
   },
   "Unauthorized": {
     "title": "Acceso denegado",
@@ -87,32 +94,32 @@
   "SignIn": {
     "title": "Iniciar sesión en la cuenta de administrador",
     "title-card": "Iniciar sesión",
-    "subtitle": "Introduce tu correo electrónico para iniciar sesión en tu cuenta",
+    "subtitle": "Introduce tu correo electrónico para acceder a tu cuenta",
     "emailLabel": "Correo electrónico",
     "emailPlaceholder": "m@example.com",
     "passwordLabel": "Contraseña",
     "forgotPassword": "¿Olvidaste tu contraseña?",
-    "submit": "Entrar",
+    "submit": "Iniciar sesión",
     "orContinueWith": "O continúa con",
-    "github": "Entrar con GitHub",
+    "github": "Iniciar sesión con GitHub",
     "noAccount": "¿No tienes una cuenta?",
-    "signup": "Regístrate",
+    "signup": "Registrarse",
     "invalidemail": "Correo electrónico no válido",
     "passwordrequired": "La contraseña es obligatoria",
     "emailrequired": "Introduce tu correo electrónico.",
     "passwordmin": "La contraseña debe tener al menos 6 caracteres",
     "passwordmax": "La contraseña debe tener como máximo 100 caracteres",
     "backToHome": "Volver al inicio",
-    "signinFailed": "Error al iniciar sesión",
+    "signinFailed": "No se pudo iniciar sesión",
     "error401": "Correo electrónico o contraseña incorrectos.",
-    "error403": "Tu acceso está bloqueado. Contacta con soporte.",
-    "captcha-not-ready": "el captcha aún no está listo",
-    "captcha-failed": "falló el captcha. inténtalo de nuevo.",
+    "error403": "Tu acceso está bloqueado. Ponte en contacto con el soporte.",
+    "captcha-not-ready": "El CAPTCHA aún no está listo",
+    "captcha-failed": "El CAPTCHA ha fallado. Inténtalo de nuevo.",
     "loading": "Cargando..."
   },
   "SignUp": {
     "title": "Crear cuenta",
-    "subtitle": "Crea tu cuenta de administrador para acceder al dashboard.",
+    "subtitle": "Crea tu cuenta de administrador para acceder al panel.",
     "title-card": "Registrarse",
     "nameLabel": "Nombre",
     "emailLabel": "Correo electrónico",
@@ -123,94 +130,94 @@
     "nameMin": "El nombre debe tener al menos 2 caracteres.",
     "nameMax": "El nombre debe tener como máximo 100 caracteres.",
     "emailRequired": "El correo electrónico es obligatorio.",
-    "invalidEmail": "Introduce una dirección de correo válida.",
+    "invalidEmail": "Introduce una dirección de correo electrónico válida.",
     "passwordMin": "La contraseña debe tener al menos 6 caracteres.",
     "passwordMax": "La contraseña debe tener como máximo 100 caracteres.",
     "confirmPasswordRequired": "Confirma tu contraseña.",
     "passwordMismatch": "Las contraseñas no coinciden.",
-    "captcha-not-ready": "reCAPTCHA aún no está listo.",
+    "captcha-not-ready": "reCAPTCHA todavía no está listo.",
     "captcha-failed": "No se pudo validar reCAPTCHA.",
-    "signupSuccess": "Cuenta creada con éxito.",
+    "signupSuccess": "La cuenta se ha creado correctamente.",
     "signupFailed": "No se pudo crear la cuenta.",
-    "unexpectedError": "Ocurrió un error inesperado al crear la cuenta.",
+    "unexpectedError": "Se produjo un error inesperado al crear la cuenta.",
     "error403": "El registro no está disponible.",
     "error429": "Demasiados intentos. Espera e inténtalo de nuevo.",
     "alreadyHaveAccount": "¿Ya tienes una cuenta?",
     "signIn": "Iniciar sesión",
-    "verificationEmailSent": "Enviamos un enlace de verificación a tu correo electrónico."
+    "verificationEmailSent": "Hemos enviado un enlace de verificación a tu correo electrónico."
   },
   "VerifyEmail": {
     "title": "Verifica tu correo electrónico",
-    "subtitle": "Confirma tu dirección de correo para continuar.",
-    "title-card": "Verificación de correo electrónico",
-    "description": "Enviamos un enlace de verificación a:",
-    "checkSpam": "¿No encuentras el correo? Revisa también tu carpeta de spam.",
+    "subtitle": "Confirma tu dirección de correo electrónico para continuar.",
+    "title-card": "Verificación del correo electrónico",
+    "description": "Hemos enviado un enlace de verificación a:",
+    "checkSpam": "¿No encuentras el correo? Revisa también la carpeta de spam.",
     "resend": "Reenviar correo",
     "resending": "Reenviando...",
-    "resendSuccess": "Correo de verificación reenviado con éxito.",
+    "resendSuccess": "El correo de verificación se ha reenviado correctamente.",
     "resendFailed": "No se pudo reenviar el correo de verificación.",
-    "missingEmail": "No se pudo identificar la dirección de correo.",
+    "missingEmail": "No se pudo identificar la dirección de correo electrónico.",
     "backToSignIn": "Volver al inicio de sesión",
-    "captcha-not-ready": "reCAPTCHA aún no está listo.",
+    "captcha-not-ready": "reCAPTCHA todavía no está listo.",
     "captcha-failed": "No se pudo validar reCAPTCHA.",
     "error429": "Demasiados intentos. Espera e inténtalo de nuevo.",
-    "unexpectedError": "Ocurrió un error inesperado. Inténtalo de nuevo.",
-    "verificationEmailSent": "Enviamos un enlace de verificación a tu correo electrónico."
+    "unexpectedError": "Se produjo un error inesperado. Inténtalo de nuevo.",
+    "verificationEmailSent": "Hemos enviado un enlace de verificación a tu correo electrónico."
   },
   "ForgotPassword": {
     "title": "Recuperar contraseña",
-    "subtitle": "Introduce tu correo electrónico para recibir un enlace de recuperación de contraseña.",
+    "subtitle": "Introduce tu dirección de correo electrónico para recibir un enlace de recuperación de contraseña.",
     "title-card": "¿Olvidaste tu contraseña?",
-    "description": "Introduce el correo asociado a tu cuenta. Si existe una cuenta, te enviaremos un enlace para restablecer tu contraseña.",
-    "emailPlaceholder": "tu@ejemplo.com",
-    "invalidEmail": "Introduce una dirección de correo válida.",
+    "description": "Introduce el correo electrónico asociado a tu cuenta. Si existe una cuenta, te enviaremos un enlace para restablecer la contraseña.",
+    "emailPlaceholder": "you@example.com",
+    "invalidEmail": "Introduce una dirección de correo electrónico válida.",
     "submit": "Enviar enlace de recuperación",
     "sending": "Enviando...",
     "backToSignIn": "Volver al inicio de sesión",
-    "requestSuccess": "Si existe una cuenta con este correo, enviaremos instrucciones para restablecer tu contraseña.",
-    "requestFailed": "No se pudo solicitar el restablecimiento de contraseña.",
-    "unexpectedError": "Ocurrió un error inesperado. Inténtalo de nuevo.",
-    "error429": "Demasiados intentos. Espera un momento antes de intentarlo de nuevo.",
+    "requestSuccess": "Si existe una cuenta asociada a este correo, te enviaremos instrucciones para restablecer la contraseña.",
+    "requestFailed": "No se pudo solicitar el restablecimiento de la contraseña.",
+    "unexpectedError": "Se produjo un error inesperado. Inténtalo de nuevo.",
+    "error429": "Demasiados intentos. Espera un momento antes de volver a intentarlo.",
     "captcha-not-ready": "La verificación de seguridad aún no está lista. Inténtalo de nuevo.",
     "captcha-failed": "No se pudo completar la verificación de seguridad."
   },
   "ResetPassword": {
     "title": "Restablecer contraseña",
     "subtitle": "Crea una nueva contraseña para acceder a tu cuenta.",
-    "title-card": "Crea una nueva contraseña",
+    "title-card": "Crear una nueva contraseña",
     "passwordPlaceholder": "Nueva contraseña",
-    "confirmPasswordPlaceholder": "Confirma la nueva contraseña",
-    "passwordMin": "Tu contraseña debe tener al menos 8 caracteres.",
+    "confirmPasswordPlaceholder": "Confirmar nueva contraseña",
+    "passwordMin": "La contraseña debe tener al menos 8 caracteres.",
     "confirmPasswordRequired": "Confirma tu nueva contraseña.",
     "passwordMismatch": "Las contraseñas no coinciden.",
     "submit": "Restablecer contraseña",
     "resetting": "Restableciendo...",
     "backToSignIn": "Volver al inicio de sesión",
-    "resetSuccess": "Tu contraseña se ha restablecido con éxito.",
-    "resetFailed": "No se pudo restablecer tu contraseña.",
-    "unexpectedError": "Ocurrió un error inesperado. Inténtalo de nuevo.",
+    "resetSuccess": "La contraseña se ha restablecido correctamente.",
+    "resetFailed": "No se pudo restablecer la contraseña.",
+    "unexpectedError": "Se produjo un error inesperado. Inténtalo de nuevo.",
     "invalidToken": "Este enlace de recuperación no es válido o ha caducado.",
-    "invalidOrExpiredToken": "El enlace de recuperación no es válido o ha caducado. Solicita un nuevo enlace.",
+    "invalidOrExpiredToken": "El enlace de recuperación no es válido o ha caducado. Solicita uno nuevo.",
     "invalidTokenTitle": "Enlace no válido o caducado",
-    "invalidTokenDescription": "Este enlace de recuperación ya no es válido. Solicita un nuevo enlace para restablecer tu contraseña.",
+    "invalidTokenDescription": "Este enlace de recuperación ya no es válido. Solicita uno nuevo para restablecer tu contraseña.",
     "requestNewLink": "Solicitar un nuevo enlace"
   },
   "twoFactor": {
     "title": "Verificación en dos pasos",
-    "subtitle": "Introduce abajo el código de tu app Google Authenticator",
+    "subtitle": "Introduce a continuación el código de tu aplicación Google Authenticator",
     "codeLabel": "Código de Google Authenticator",
     "codeLength": "El código debe tener exactamente 6 dígitos",
     "verify": "Verificar",
-    "secureNote": "Tu cuenta está protegida con autenticación en dos pasos",
+    "secureNote": "Tu cuenta está protegida con autenticación de dos factores",
     "backToLogin": "Volver al inicio de sesión",
     "codeExpires": "El código caduca en 30 segundos",
     "invalidCode": "Código no válido",
-    "successVerified": "2FA verificado con éxito",
+    "successVerified": "Autenticación de dos factores verificada correctamente",
     "onlyNumbers": "Solo se permiten números",
-    "recoveryTitle": "Usa un código de recuperación",
+    "recoveryTitle": "Usar un código de recuperación",
     "recoveryCodeLabel": "Código de recuperación",
     "recoveryCodeRequired": "Introduce un código de recuperación",
-    "invalidRecoveryCode": "Código de recuperación no válido o ya utilizado",
+    "invalidRecoveryCode": "El código de recuperación no es válido o ya se ha utilizado",
     "verifyRecovery": "Verificar código de recuperación",
     "useRecoveryCode": "Usar un código de recuperación",
     "useAuthenticator": "Usar Google Authenticator",
@@ -218,17 +225,17 @@
   },
   "twoFactorSetup": {
     "passwordMinLength": "La contraseña debe tener al menos 6 caracteres.",
-    "passwordMaxLength": "La contraseña es demasiado larga.",
-    "codeLength": "El código debe tener 6 dígitos.",
-    "onlyNumbers": "El código solo debe contener números.",
+    "passwordMaxLength": "Password is too long.",
+    "codeLength": "The code must contain 6 digits.",
+    "onlyNumbers": "The code must contain only numbers.",
     "status": {
-      "title": "Autenticación en dos pasos",
+      "title": "Autenticación de dos factores",
       "enabled": "Activada",
       "disabled": "Desactivada",
-      "enabledDescription": "Tu cuenta está protegida con una app de autenticación.",
-      "disabledDescription": "Protege tu cuenta de administrador con una app de autenticación.",
+      "enabledDescription": "Tu cuenta está protegida con una aplicación de autenticación.",
+      "disabledDescription": "Protege tu cuenta de administrador con una aplicación de autenticación.",
       "replaceAuthenticator": "Reemplazar autenticador",
-      "enable": "Activar autenticación en dos pasos"
+      "enable": "Activar la autenticación de dos factores"
     },
     "password": {
       "title": "Confirma tu contraseña",
@@ -236,17 +243,17 @@
     },
     "authenticator": {
       "title": "Configurar autenticador",
-      "scanDescription": "Escanea este código QR con tu app de autenticación.",
+      "scanDescription": "Escanea este código QR con tu aplicación de autenticación.",
       "codeLabel": "Código del autenticador"
     },
     "recovery": {
       "title": "Guarda tus códigos de recuperación",
-      "description": "Guarda estos códigos en un lugar seguro. Cada código de recuperación solo puede usarse una vez.",
+      "description": "Guarda estos códigos en un lugar seguro. Cada código de recuperación solo se puede usar una vez.",
       "copy": "Copiar códigos de recuperación",
       "saved": "He guardado mis códigos de recuperación"
     },
     "completed": {
-      "title": "Autenticación en dos pasos configurada",
+      "title": "Autenticación de dos factores configurada",
       "description": "Tu autenticador está listo para proteger tu cuenta de administrador."
     },
     "actions": {
@@ -255,21 +262,60 @@
       "preparing": "Preparando...",
       "verifying": "Verificando...",
       "verifyAuthenticator": "Verificar autenticador",
-      "done": "Listo"
+      "done": "Hecho"
     },
     "errors": {
       "replaceAuthenticator": "No se pudo reemplazar el autenticador actual.",
-      "startSetup": "No se pudo iniciar la configuración de la autenticación en dos pasos.",
-      "configure": "No se pudo configurar la autenticación en dos pasos.",
+      "startSetup": "No se pudo iniciar la configuración de la autenticación de dos factores.",
+      "configure": "No se pudo configurar la autenticación de dos factores.",
       "createTotp": "No se pudo crear el autenticador TOTP.",
-      "unexpectedSetup": "Ocurrió un error inesperado al configurar la autenticación en dos pasos.",
+      "unexpectedSetup": "Se produjo un error inesperado al configurar la autenticación de dos factores.",
       "invalidAuthenticatorCode": "El código del autenticador no es válido.",
-      "unexpectedVerification": "Ocurrió un error inesperado al verificar el autenticador.",
+      "unexpectedVerification": "Se produjo un error inesperado al verificar el autenticador.",
       "copyRecoveryCodes": "No se pudieron copiar los códigos de recuperación."
     },
     "success": {
-      "authenticatorConfigured": "Autenticador configurado con éxito.",
+      "authenticatorConfigured": "El autenticador se ha configurado correctamente.",
       "recoveryCodesCopied": "Códigos de recuperación copiados."
+    }
+  },
+  "CommandPalette": {
+    "searchPlaceholder": "Buscar páginas...",
+    "pressToNavigate": "Pulsa ⌘K para navegar",
+    "command": {
+      "title": "Panel - Next.js Boilerplate FullStack",
+      "navigate": "Navegación",
+      "settings": "Configuración",
+      "empty": "No se han encontrado resultados",
+      "description": "Descripción de la página",
+      "navigation": "Navegación"
+    },
+    "nav": {
+      "home": "Inicio",
+      "about": "Acerca de",
+      "services": "Servicios",
+      "projects": "Proyectos",
+      "blog": "Blog",
+      "contact": "Contacto",
+      "settings": "Configuración",
+      "dashboard": "Panel",
+      "courses": "Cursos",
+      "new-course": "Nuevo curso",
+      "posts": {
+        "index": "Publicaciones",
+        "new": "Nueva publicación",
+        "tags": "Etiquetas"
+      },
+      "tags": {
+        "new": "Nueva etiqueta"
+      },
+      "analytics": {
+        "title": "Analítica",
+        "overview": "Resumen",
+        "traffic": "Tráfico",
+        "security": "Seguridad"
+      },
+      "newsletter": "Boletín"
     }
   }
 }

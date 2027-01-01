@@ -90,7 +90,7 @@ export async function sendVerificationEmail({
                         "
                       >
                         Please verify your email address to activate your
-                        Portfolio Blog account.
+                        Nextjs Boilerplate account.
                       </p>
 
                       <a
